@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fatou-pre-commit"
-version = "1.0.0"
+version = "1.0.1"
 description = "pre-commit hook wrapper for fatou"
 license = { text = "MIT" }
 requires-python = ">=3.10"
-dependencies = ["fatou==1.0.0"]
+dependencies = ["fatou==1.0.1"]
 
 [tool.setuptools]
 py-modules = []
